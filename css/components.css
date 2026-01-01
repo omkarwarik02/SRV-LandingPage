@@ -1,0 +1,138 @@
+
+
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.header__brand img {
+  height: 120px;
+  width: auto;
+  background:transparent;
+  padding: 6px;
+  border-radius: 12px;
+}
+
+.header__cta {
+  background: #3f186a;
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+
+
+/* left text */
+.hero__content h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.hero__title-highlight {
+  color: #ffd36a;
+}
+
+.hero__subtitle {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+}
+
+/* event pill */
+.hero__event {
+  display: inline-flex;
+  gap: 1.5rem;
+  padding: 0.85rem 1.5rem;
+  margin-top: 1.5rem;
+
+  background: #f3d9a4;
+  color: #3b2a14;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+
+
+.hero__form {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 18px;
+  color: #ffffff;
+  max-width: 360px;
+}
+
+.enquiry-form__field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.enquiry-form__field input,
+.enquiry-form__field select {
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.enquiry-form__submit {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem;
+
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enquiry-form__submit:hover {
+  background: #ffffff;
+  color: #3f186a;
+}
+
+
+
+.trust__item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trust__item img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.feature-track {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+
+  animation: featureSlideLeft 24s linear infinite;
+  will-change: transform;
+}
+
+.features_img {
+  flex: 0 0 auto;
+}
+
+.features_img img {
+  height: 260px;        
+  width: auto;
+  display: block;
+}
+@keyframes featureSlideLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
